@@ -14,7 +14,7 @@
 #   Arch Linux: sudo pacman -S xdotool
 #   Ubuntu/Debian: sudo apt install xdotool
 
-SHOW_PASSWORD=false
+SHOW_PASSWORD=true
 
 # Parse prompt line arguments
 while getopts "P" opt; do
@@ -43,7 +43,7 @@ if [ -z "$PASSWORD" ]; then
     echo "Error: No prompt entered"
     exit 1
 fi
-DELAY=0.3  # Delay between keystrokes (1 second)
+DELAY=0.05  # Delay between keystrokes (1 second)
 SLEEP=5
 
 echo "Starting in $SLEEP seconds... Switch to your terminal window!"
