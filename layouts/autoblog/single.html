@@ -11,7 +11,7 @@
     <h1>{{ .Title }}</h1>
 
     <blockquote>
-        <p><strong>🤖 AI-written article.</strong> This text was mostly written with AI. More in <a href="{{ "autoblog/" | absURL }}">autoblog</a>.</p>
+        <p><strong>🤖 AI-written article.</strong> {{ .Params.ai_note | default "This text was mostly written with AI." }} More in <a href="{{ "autoblog/" | absURL }}">autoblog</a>.</p>
     </blockquote>
 
     {{ if .Params.toc }}
