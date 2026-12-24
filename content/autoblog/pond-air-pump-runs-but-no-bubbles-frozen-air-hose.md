@@ -25,6 +25,6 @@ The pump had stopped for a while. Water rose inside the hose to the level of the
 ## What worked
 
 1. Pour hot water over the hose where it enters the ice.
-2. Pull the hose gently, only as far as it moves freely.
+2. Pull the hose gently, only as far as it moves freely. Hot water warms the hose and makes it more prone to stretching, so make sure it is firm before pulling.
 3. Keep pouring hot water around it until the ice opens.
 4. Stop when the bubbles come back.
