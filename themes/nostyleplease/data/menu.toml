@@ -27,6 +27,16 @@ title = "📝 blogs"
   section = "posts"
 
 [[entries]]
+title = "🤖 autoblog"
+url = "autoblog"
+  [entries.post_list]
+  limit = 5
+  show_more = true
+  show_more_text = "See all..."
+  show_more_url = "autoblog"
+  section = "autoblog"
+
+[[entries]]
 title = "🔗 links"
 
   [[entries.entries]]
