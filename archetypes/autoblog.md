@@ -1,5 +1,5 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
+title: "🤖 AI: {{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
 draft: true
 toc: true

@@ -10,7 +10,9 @@
 
     <h1>{{ .Title }}</h1>
 
-    <p><em>🤖 Mostly written with AI. More in <a href="{{ "autoblog/" | absURL }}">autoblog</a>.</em></p>
+    <blockquote>
+        <p><strong>🤖 AI-written article.</strong> This text was mostly written with AI. More in <a href="{{ "autoblog/" | absURL }}">autoblog</a>.</p>
+    </blockquote>
 
     {{ if .Params.toc }}
         <aside {{ if .Params.tocBorder }} class="toc" {{ end }}>
